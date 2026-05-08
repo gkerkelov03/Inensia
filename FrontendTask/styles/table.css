@@ -1,0 +1,42 @@
+table {
+    margin: auto;
+    background: linear-gradient(-45deg, #f3904f, #3b4371);
+    border-collapse: collapse;
+    box-shadow: 0 26px 58px 0 rgba(0, 0, 0, 0.22),
+        0 5px 14px 0 rgba(0, 0, 0, 0.18);
+    border-radius: 2rem;
+}
+
+th,
+td {
+    padding: 15px;
+    background-color: hsla(0, 0%, 100%, 0.25);
+    color: #fff;
+    padding: 1.25rem 3rem;
+    text-align: left;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+thead th {
+    border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+    font-weight: 1000;
+    letter-spacing: 2px;
+}
+
+tr:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+thead th:first-child {
+    border-radius: 2rem 0 0 0;
+}
+thead th:last-child {
+    border-radius: 0 2rem 0 0;
+}
+table tr:last-child td:first-child {
+    border-radius: 0 0 0 2rem;
+}
+table tr:last-child td:last-child {
+    border-radius: 0 0 2rem 0;
+}

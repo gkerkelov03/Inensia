@@ -1,0 +1,76 @@
+.export-btn {
+    display: block;
+    margin: auto;
+    width: 8rem;
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+    position: relative;
+    padding: 19px 22px;
+    transition: all 1s ease;
+}
+
+.export-btn:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    border-radius: 28px;
+    background: #f5b388;
+    width: 56px;
+    height: 56px;
+    transition: all 0.3s ease;
+}
+
+.export-btn span {
+    position: relative;
+    font-size: 1.25rem;
+    line-height: 18px;
+    font-weight: 900;
+    letter-spacing: 2.5px;
+    vertical-align: middle;
+}
+
+.export-btn svg {
+    position: relative;
+    top: 0;
+    margin-left: 10px;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke: #111;
+    stroke-width: 2;
+    transform: translateX(-5px);
+    transition: all 0.3s ease;
+}
+
+.export-btn:hover {
+    color: white;
+}
+
+.export-btn:hover:before {
+    width: 100%;
+    background: #525880;
+    cursor: pointer;
+    box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.export-btn:hover svg {
+    cursor: pointer;
+}
+
+.export-btn:hover svg path,
+.export-btn:hover polyline {
+    transition: all 1s ease;
+    stroke: white;
+}
+
+.export-btn svg:hover,
+.export-btn span {
+    cursor: pointer;
+}
+
+.export-btn:active {
+    transform: scale(0.5);
+}
